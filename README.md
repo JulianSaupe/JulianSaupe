@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**JulianSaupe/JulianSaupe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Julian**, a Computer Science student at **Augsburg University** passionate about backend development and learning new technologies.  
+Currently exploring **Go** alongside my academic work.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+- 🎓 Studying **CS @ Augsburg University**
+- 💻 Interested in backend architecture
+- 📚 Currently learning **Go**
+
+---
+
+### 🛠️ Tech Stack
+**Languages:**  
+`PHP` `Go` `Python`
+
+---
+
+### 📈 GitHub Stats
+![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=JulianSaupe&show_icons=true&theme=tokyonight)
